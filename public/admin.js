@@ -36,7 +36,7 @@ function login(err) {
   const p = el("input"); p.type = "password"; p.placeholder = "סיסמת ניהול"; p.autocomplete = "current-password";
   const m = el("div", "msg", err || ""), g = el("button", "btn w", "כניסה"); g.style.marginTop = "10px";
   const go = async () => { PASS = p.value; const r = await api("/login", { method: "POST" }).catch(() => null); if (r && r.ok) { try { sessionStorage.setItem("sg-pass", PASS); } catch {} load(); } else { const j = r ? await r.json().catch(() => ({})) : {}; m.textContent = j.error || "אין חיבור לשרת"; } };
-  g.onclick = go; p.onkeydown = (e) => e.key === "Enter" && go();
+  g.onclick = go; p.addEventListener("keydown", (e) => { if (e.key === "Enter") go(); });
   b.append(lg, el("h2", 0, "ניהול החנות"), p, m, g); a.append(b); p.focus();
 }
 async function load() {
