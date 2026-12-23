@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ניהול – Samuel Global</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.ad{max-width:900px;margin:0 auto;padding:16px 16px 80px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0 16px;border-bottom:1px solid var(--line);margin-bottom:16px;flex-wrap:wrap}
+.top img{height:42px}
+.atabs{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+.atabs button{min-height:42px;padding:8px 18px;border-radius:6px;border:1px solid var(--line);background:transparent;cursor:pointer}
+.atabs button.on{background:var(--grad);color:#081540;font-weight:700;border-color:transparent}
+.row{display:flex;gap:12px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--s1);margin-bottom:8px}
+.row img,.row .ph{width:64px;height:64px;border-radius:6px;object-fit:cover;background:#0A1746;flex:none}
+.row .t{flex:1;min-width:0}.row .t small{color:var(--mute);display:block}
+.f{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.f label{display:flex;flex-direction:column;gap:4px;font-size:.88rem;color:var(--mute)}
+.f .full{grid-column:1/-1}
+.chk{flex-direction:row!important;align-items:center;gap:10px!important;color:var(--ink)!important;font-size:1rem!important}.chk input{width:22px;height:22px}
+.var{display:grid;grid-template-columns:90px 1fr 70px auto;gap:10px;align-items:center;padding:10px;border:1px dashed var(--line);border-radius:8px;margin-bottom:8px}
+.var .pic{width:90px;height:90px;border-radius:6px;background:#0A1746 center/cover;display:flex;align-items:center;justify-content:center;color:var(--mute);font-size:.8rem;text-align:center;cursor:pointer;border:1px solid var(--line)}
+.var input[type=color]{height:46px;padding:4px}
+.bar{position:sticky;bottom:0;background:rgba(8,21,64,.96);padding:12px 0;border-top:1px solid var(--line);display:flex;gap:10px;margin-top:16px}
+.st{color:var(--gold2);min-height:1.4em;margin:8px 0}
+.ord{background:var(--s1);border:1px solid var(--line);border-radius:8px;padding:14px;margin-bottom:10px}
+.ord .l{display:flex;gap:10px;align-items:center;padding:6px 0;border-top:1px solid var(--line)}
+.ord .l img{width:56px;height:56px;border-radius:6px;object-fit:cover}
+.sm{font-size:.9rem;padding:6px 14px;min-height:38px}
+@media(max-width:600px){.f{grid-template-columns:1fr}.var{grid-template-columns:80px 1fr}.var .pic{width:80px;height:80px}}
+</style>
+</head>
+<body>
+<div class="ad" id="ad"></div>
+<div id="toast" role="status"></div>
+<script src="admin.js"></script>
+</body>
+</html>
